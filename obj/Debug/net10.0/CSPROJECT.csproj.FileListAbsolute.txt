@@ -1,0 +1,14 @@
+X:\RPL\CSPROJECT\bin\Debug\net10.0\CSPROJECT.exe
+X:\RPL\CSPROJECT\bin\Debug\net10.0\CSPROJECT.deps.json
+X:\RPL\CSPROJECT\bin\Debug\net10.0\CSPROJECT.runtimeconfig.json
+X:\RPL\CSPROJECT\bin\Debug\net10.0\CSPROJECT.dll
+X:\RPL\CSPROJECT\bin\Debug\net10.0\CSPROJECT.pdb
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.GeneratedMSBuildEditorConfig.editorconfig
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.AssemblyInfoInputs.cache
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.AssemblyInfo.cs
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.csproj.CoreCompileInputs.cache
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.dll
+X:\RPL\CSPROJECT\obj\Debug\net10.0\refint\CSPROJECT.dll
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.pdb
+X:\RPL\CSPROJECT\obj\Debug\net10.0\CSPROJECT.genruntimeconfig.cache
+X:\RPL\CSPROJECT\obj\Debug\net10.0\ref\CSPROJECT.dll
